@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<title>The Racing Blog</title>
+	<link rel="stylesheet" href="style.css" type="text/css" media="screen" />
+	<!-- Favicon para modo claro -->
+	<link rel="icon" href="images/Favicon1.png" media="(prefers-color-scheme: light)" type="image/svg+xml">
+
+	<!-- Favicon para modo oscuro -->
+	<link rel="icon" href="images/Favicon2.png" media="(prefers-color-scheme: dark)" type="image/svg+xml">
+</head>
+<body>
+
+	<header>
+		<h1>Blog Automovilismo</h1>
+	</header>
+	<nav>
+		<ul>
+			<li class="selected"><a href="#">Noticias</a></li>
+			<li><a href="#">Pilotos</a></li>
+			<li><a href="#">Carreras</a></li>
+			<li><a href="#">Contacto</a></li>
+		</ul>
+	</nav>
+	<section id="intro">
+		<header>
+			<h2>¿Te apasiona la velocidad tanto como a nosotros?</h2>
+		</header>
+		<p>Bienvenido a nuestro blog sobre automovilismo. Aquí encontrarás noticias de Fórmula 1, rallies, historia del motor y las últimas innovaciones en coches deportivos.</p>
+	</section>
+	<div id="content">
+		<div id="mainContent">
+			<section>
+				<article class="blogPost">
+					<header>
+						<h2>Victoria épica en el Gran Premio de Mónaco</h2>
+						<p>Publicado el <time datetime="2025-09-28">28 Septiembre 2025</time> por <a href="#">Juan Pérez</a> - <a href="#comments">5 comentarios</a></p>
+					</header>
+					<div>
+						<p>El circuito urbano de Mónaco volvió a ofrecer espectáculo con adelantamientos imposibles y una lucha intensa entre los mejores pilotos del mundo. El vencedor sorprendió con una estrategia arriesgada de neumáticos que le dio la gloria.</p>
+					
+						<img src="images/coche5.jpg" alt="Carrera en Mónaco" />
+
+						<p>La carrera estuvo marcada por la lluvia intermitente y los múltiples accidentes que obligaron a desplegar el coche de seguridad en varias ocasiones. Sin duda, un GP para recordar.</p>
+
+						<p>Con esta victoria, el piloto se coloca como líder del campeonato, aumentando la emoción de la temporada. ¿Podrá mantener la ventaja en las próximas carreras?</p>
+					</div>
+				</article>
+			<video controls class="video-intro" poster="images/coche5.jpg">
+			<source src="videos/motor.mp4" type="video/mp4">
+			Tu navegador no soporta la etiqueta de vídeo.
+		</video>
+
+		<!-- E2: Áudio -->
+		<audio controls class="audio-intro">
+			<source src="audio/engine-sound.mp3" type="audio/mpeg">
+			Tu navegador no soporta la etiqueta de audio.
+		</audio>
+			</section>
+			<section id="comments">
+				<h3>Comentarios</h3>
+				<article>
+					<header>
+						<a href="#">Carlos Alonso</a> el <time datetime="2025-09-28T23:35:20+01:00">28 Septiembre 2025 a las 23:35</time>
+					</header>
+					<p>¡Increíble carrera! El adelantamiento en la última vuelta fue brutal.</p>
+				</article>
+				<article>
+					<header>
+						<a href="#">María López</a> el <time datetime="2025-09-28T23:40:09+01:00">28 Septiembre 2025 a las 23:40</time>
+					</header>
+					<p>Mónaco nunca decepciona, me encanta la estrategia de boxes que usó el ganador.</p>
+				</article>
+			</section>
+			<form action="#" method="post">
+				<h3>Deja un comentario</h3>
+				<p>
+					<label for="name">Nombre</label>
+					<input name="name" id="name" type="text" required />
+				</p>
+				<p>
+					<label for="email">E-mail</label>
+					<input name="email" id="email" type="email" required />
+				</p>
+				<p>
+					<label for="website">Web</label>
+					<input name="website" id="website" type="url" />
+				</p>
+				<p>
+					<label for="comment">Comentario</label>
+					<textarea name="comment" id="comment" required></textarea>
+				</p>
+				<p><input type="submit" value="Enviar comentario" /></p>
+			</form>
+		</div>
+		<aside>
+			<section>
+				<header>
+					<h3>Categorías</h3>
+				</header>
+				<ul>
+					<li><a href="#">Fórmula 1</a></li>
+					<li><a href="#">Rally</a></li>
+					<li><a href="#">Historia del motor</a></li>
+					<li><a href="#">Coches clásicos</a></li>
+					<li><a href="#">Tecnología</a></li>
+				</ul>
+			</section>
+			<section>
+				<header>
+					<h3>Archivo</h3>
+				</header>
+				<ul>
+					<li><a href="#">Agosto 2025</a></li>
+					<li><a href="#">Julio 2025</a></li>
+					<li><a href="#">Junio 2025</a></li>
+					<li><a href="#">Mayo 2025</a></li>
+					<li><a href="#">Abril 2025</a></li>
+				</ul>
+			</section>
+		</aside>
+	</div>
+	<footer>
+		<div>
+			<section id="about">
+				<header>
+					<h3>Sobre el blog</h3>
+				</header>
+				<p>Este espacio está dedicado a los amantes del automovilismo, desde la Fórmula 1 hasta el rally. Aquí compartimos noticias, análisis y curiosidades del mundo del motor.</p>
+			</section>
+			<section id="blogroll">
+				<header>
+					<h3>Enlaces recomendados</h3>
+				</header>
+				<ul>
+					<li><a href="#">F1 Oficial</a></li>
+					<li><a href="#">Rally World</a></li>
+					<li><a href="#">Top Gear</a></li>
+					<li><a href="#">Motorsport.com</a></li>
+				</ul>
+			</section>
+			<section id="popular">
+				<header>
+					<h3>Populares</h3>
+				</header>
+				<ul>
+					<li><a href="#">10 mejores circuitos de la historia</a></li>
+					<li><a href="#">Los pilotos más rápidos</a></li>
+					<li><a href="#">Los coches más icónicos</a></li>
+					<li><a href="#">Historia de Ferrari en F1</a></li>
+					<li><a href="#">Cómo funcionan los neumáticos de lluvia</a></li>
+				</ul>
+			</section>
+		</div>
+	</footer>
+	
+</body>
+</html>
